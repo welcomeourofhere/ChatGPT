@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BarberHouse — стиль, который говорит за тебя</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="cover" aria-label="Анимированная обложка барбершопа">
+    <div class="overlay"></div>
+
+    <header class="topbar">
+      <div class="brand">BARBER<span>HOUSE</span></div>
+      <a class="cta-small" href="#booking">Записаться</a>
+    </header>
+
+    <section class="hero">
+      <p class="tag">Премиальный барбершоп в центре города</p>
+      <h1>Стрижки и бритьё <br> с характером</h1>
+      <p class="subtitle">
+        Индивидуальный стиль, сервис уровня люкс и атмосфера мужского клуба.
+      </p>
+
+      <div class="badges">
+        <div class="badge">✂️ Стрижка + укладка от 1200 ₽</div>
+        <div class="badge">🪒 Королевское бритьё за 45 мин</div>
+        <div class="badge">🔥 -20% на первое посещение</div>
+      </div>
+
+      <div class="actions" id="booking">
+        <a href="#" class="btn btn-primary">Забронировать время</a>
+        <a href="#" class="btn btn-ghost">Смотреть акции</a>
+      </div>
+    </section>
+
+    <aside class="promo-card" aria-label="Акция недели">
+      <h2>Акция недели</h2>
+      <p class="promo-title">Комплекс “Gentleman Pack”</p>
+      <p class="promo-desc">Стрижка + моделирование бороды + уход премиум-косметикой.</p>
+      <p class="promo-price"><span>3200 ₽</span> 2490 ₽</p>
+      <p class="promo-time">До 30 апреля 2026</p>
+    </aside>
+
+    <div class="gallery" aria-label="Галерея работ">
+      <img src="https://images.unsplash.com/photo-1621605815971-fbc98d665033?auto=format&fit=crop&w=900&q=80" alt="Барбер выполняет стрижку" loading="lazy" />
+      <img src="https://images.unsplash.com/photo-1622286342621-4bd786c2447c?auto=format&fit=crop&w=900&q=80" alt="Интерьер современного барбершопа" loading="lazy" />
+      <img src="https://images.unsplash.com/photo-1517832606299-7ae9b720a186?auto=format&fit=crop&w=900&q=80" alt="Мужская стрижка крупным планом" loading="lazy" />
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
